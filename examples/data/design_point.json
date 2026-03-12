@@ -1,0 +1,38 @@
+{
+  "inlet": {
+    "Wdes": 19.9,
+    "PRdes": 1.0
+  },
+
+  "compressor": {
+    "Ndes": 16540.0,
+    "Etades": 0.825,
+    "PRdes": 6.92,
+    "Ncmapdes": 1.0,
+    "betamapdes": 0.75
+  },
+
+  "combustor": {
+    "PRdes": 1.0,
+    "Etades": 1.0,
+    "Wfdes": 0.38,
+    "LHVdes": 43031.0,
+    "HCratiodes": 1.9167,
+    "OCratiodes": 0.0
+  },
+
+  "turbine": {
+    "Ndes": 16540.0,
+    "Etades": 0.88,
+    "Ncmapdes": 1.0,
+    "betamapdes": 0.50943,
+    "Etamechdes": 0.99    
+  },
+
+  "nozzle": {
+    "Athroat_des": 0.05812,
+    "CXdes": 1.0,
+    "CVdes": 1.0,
+    "CDdes": 1.0
+  }
+}
