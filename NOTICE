@@ -1,0 +1,8 @@
+TurboGrad
+Copyright (c) 2026 Daniel Cisneros Acevedo
+Licensed under the MIT License; see LICENSE.
+
+Contains work derived from the Python Gas turbine Simulation Program (GSPy),
+Copyright 2026 Wilfried Visser / Oscar Kogenhop, licensed under the Apache
+License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0).
+Those parts have been modified.

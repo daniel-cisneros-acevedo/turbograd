@@ -1,0 +1,77 @@
+{
+  "inlet": {
+    "Wdes": 337.0,
+    "PRdes": 1.0
+  },
+
+  "fan_lpc": {
+    "Ndes": 4880.0,
+    "BPRdes": 5.3,
+    "Cf": 1.0,
+    "Ncmapdes_core": 0.95,
+    "betamapdes_core": 0.7,
+    "PRdes_core": 2.33,
+    "Etades_core": 0.8696,
+    "Ncmapdes_duct": 0.95,
+    "betamapdes_duct": 0.7,
+    "PRdes_duct": 1.65,
+    "Etades_duct": 0.8606
+  },
+
+  "hpc": {
+    "Ndes": 14000.0,
+    "PRdes": 10.9,
+    "Etades": 0.8433,
+    "Ncmapdes": 1.0,
+    "betamapdes": 0.8
+  },
+
+  "combustor": {
+    "Wfdes": 1.1086774604,
+    "PRdes": 1.0,
+    "Etades": 1.0,
+    "LHVdes": 43031.0,
+    "HCratiodes": 1.9167,
+    "OCratiodes": 0.0
+  },
+
+  "hpt": {
+    "Ndes": 14000.0,
+    "Etades": 0.8732,
+    "Ncmapdes": 1.0,
+    "betamapdes": 0.65,
+    "Etamechdes": 1.0
+  },
+
+  "lpt": {
+    "Ndes": 4480.0,
+    "Etades": 0.8682,
+    "Ncmapdes": 1.0,
+    "betamapdes": 0.7,
+    "Etamechdes": 1.0
+  },
+
+  "duct_hot": {
+    "PRdes": 1.0
+  },
+
+  "nozzle_hot": {
+    "CXdes": 1.0,
+    "CVdes": 1.0,
+    "CDdes": 1.0
+  },
+
+  "duct_cold": {
+    "PRdes": 1.0
+  },
+
+  "nozzle_cold": {
+    "CXdes": 1.0,
+    "CVdes": 1.0,
+    "CDdes": 1.0
+  },
+
+  "fuel_control": {
+    "Wfdes": 1.1086774604
+  }
+}
